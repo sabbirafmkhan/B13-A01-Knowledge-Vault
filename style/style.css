@@ -154,6 +154,10 @@ nav {
   justify-content: center;
   align-items: center;
 }
+.card-div:hover {
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  cursor: pointer;
+}
 .card-image-container {
   height: 60px;
   width: 60px;
@@ -188,3 +192,42 @@ nav {
   color: #627382;
 }
 /* card section style end */
+
+/* image and title container section style start */
+.img-title-container {
+  display: flex;
+  justify-content: center;
+  margin: 120px;
+  gap: 100px;
+}
+.img-title-content {
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.img-title-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+.img-title-p-heading {
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  text-transform: uppercase;
+  color: #30b868;
+}
+.img-title-p {
+  font-size: 16px;
+  font-weight: 400;
+  text-align: left;
+  color: #627382;
+}
+.img-title-ul {
+  margin-top: 24px;
+  padding-left: 20px;
+  list-style-image: url("../assets/CheckCircle.png");
+}
+/* image and title container section style End */
