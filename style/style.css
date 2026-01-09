@@ -231,3 +231,46 @@ nav {
   list-style-image: url("../assets/CheckCircle.png");
 }
 /* image and title container section style End */
+
+/* early-access-section-container style start  */
+.early-access-section-container {
+  margin: 120px;
+  padding: 80px 40px;
+  background-color: rgba(247, 246, 242, 1);
+  height: 400px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.early-access-section-container h1 {
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.early-access-section-container p {
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  color: #627382;
+}
+.early-access-section-btn {
+  padding: 16px;
+  background-color: #30b868;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  border-radius: 4px;
+  gap: 8px;
+  border: none;
+}
+
+.early-access-section-btn:hover {
+  background-color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+/* early-access-section-container style end  */
